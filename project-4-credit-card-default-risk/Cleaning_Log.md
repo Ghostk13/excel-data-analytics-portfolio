@@ -9,4 +9,4 @@
 | PAY_1 | Noted that no PAY_1 column exists | Avoids confusion about a missing month |
 | Unknown codes | EDUCATION 4 grouped as "Other"; EDUCATION 0, 5, 6 as "Unknown"; MARRIAGE 0 and 3 as "Other" | Matches the categories in the workbook tables |
 | Power Query | Used for most cleaning and formatting | Repeatable, auditable steps |
-
+| Negative bills | Left as provided: about 3,900 negative BILL_AMT values kept unchanged | Source values not altered; likely overpayments |

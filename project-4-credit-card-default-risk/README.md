@@ -72,6 +72,7 @@ See the [Cleaning Log](Cleaning_Log.md) for the documented preparation steps.
 - Formatted credit limit, bill, and payment amounts, and related charts, as currency (NT$).
 - Grouped undocumented codes: EDUCATION 4 as "Other," and EDUCATION 0, 5, and 6 as "Unknown." MARRIAGE 0 and 3 are grouped as "Other."
 - Used Power Query for most of the cleaning and formatting.
+- Left the source values unchanged. About 3,900 bill amounts (BILL_AMT1 to BILL_AMT6) are negative, which is likely overpayments. They are kept as provided in the source data.
 
 ### 2. Summary Tables and PivotTables
 - Built summary tables for default rate by education, marriage, sex, and age, and for credit limit by education.
