@@ -17,11 +17,9 @@ The project includes Power Query cleaning, decoded codes, renamed columns, curre
 
 ## Dashboard
 
-*Screenshots go in the `screenshots/` folder and are linked here.*
-
 ![Excel dashboard: default rate by credit limit and education](screenshots/dashboard.png)
 
-The dashboard shows KPI cells for overall default rate and the highest-risk segment, with charts for credit limit band, education, and late-month count.
+The dashboard shows the split of defaults (23,364 no, 6,636 yes), default by education, marriage, sex and age, and leftover balances over six months, with slicers for payment status and month.
 
 ---
 
