@@ -60,6 +60,8 @@ One idea was that customers with more education are more comfortable carrying ba
 
 **Source:** [UCI Machine Learning Repository: Default of Credit Card Clients](https://archive.ics.uci.edu/dataset/350/default+of+credit+card+clients)
 
+**Citation:** Yeh, I-C., & Lien, C. (2009). The comparisons of data mining techniques for the predictive accuracy of probability of default of credit card clients. *Expert Systems with Applications*, 36(2), 2473-2480. Dataset: UCI Machine Learning Repository, Default of Credit Card Clients. https://archive.ics.uci.edu/dataset/350/default+of+credit+card+clients
+
 See the [Cleaning Log](Cleaning_Log.md) for the documented preparation steps.
 
 ---

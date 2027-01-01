@@ -15,6 +15,12 @@ Projects are organized into individual folders, each with its own documentation 
 
 ---
 
+## Data Sources
+
+Project 4 uses the UCI Machine Learning Repository dataset, Default of Credit Card Clients. Full citation is in the [Project 4 README](project-4-credit-card-default-risk/README.md#dataset).
+
+---
+
 ## Skills and Tools
 
 - **Data Cleaning and Preparation:** Decoding coded fields, renaming columns, setting data types, and handling undocumented values.
