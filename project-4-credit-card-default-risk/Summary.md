@@ -1,11 +1,7 @@
-# Summary: Credit Card Default Risk
+# Summary: Credit Card Default
 
-**Question:** Which customers are most likely to fall behind on payments, and how should credit limits and review triggers be set?
+**Question:** Which customer segments are most likely to default, and how does credit limit relate to education?
 
-**Finding:** Customers with two or more late months in the six-month window default at 52.8%, versus 15.0% for everyone else. They are 19% of accounts but produce 45% of defaults.
+**Findings:** Overall, 22.1% of accounts defaulted. Default was lowest for graduate-school customers (19.2%), higher for university (23.7%), and highest for high school (25.2%). Average credit limit follows the same order, from about NT$213,000 for graduate school to about NT$127,000 for high school.
 
-**Other results:** Overall default rate is 22.1%. Default is highest at credit limits of NT$50,000 or less (31.8%).
-
-**Recommendation:** Add a review trigger after the second late month, and consider lower limits for the lowest credit limit band.
-
-**Caveat:** 2005 data, used as a method exercise.
+**Caveat:** 2005 data, used as an analysis exercise. Associations, not causes.

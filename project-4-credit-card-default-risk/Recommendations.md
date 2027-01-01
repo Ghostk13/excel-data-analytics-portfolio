@@ -1,5 +1,5 @@
-# Recommendations: Credit Card Default Risk
+# Recommendations: Credit Card Default
 
-1. **Add a review trigger after the second late month.** Accounts with two or more late months default at 52.8%, versus 15.0% for the rest.
-2. **Review limits for accounts at NT$50,000 or less.** Their default rate is 31.8%, the highest credit limit band.
-3. **Validate before acting.** Test the trigger on newer data and check its effect on defaults before rolling it out.
+1. **Review limits and monitoring for high-school and older-age segments.** These have the highest default rates.
+2. **Check whether education-based limits are justified.** Test the pattern on newer data before relying on it.
+3. **Do not treat balances as a driver of default** based on this data.

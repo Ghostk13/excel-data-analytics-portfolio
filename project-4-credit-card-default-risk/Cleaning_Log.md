@@ -7,7 +7,6 @@
 | Currency format | Formatted limit, bill, and payment amounts as NT$ | Amounts read as money, not plain numbers |
 | Status codes | Built a lookup tab for PAY_0, PAY_2 to PAY_6 | The source describes the codes only loosely |
 | PAY_1 | Noted that no PAY_1 column exists | Avoids confusion about a missing month |
-| Unknown codes | Grouped EDUCATION 0, 4, 5, 6 and MARRIAGE 0 as "Other/Unknown" | Undocumented or "other" categories, kept separate and labeled |
+| Unknown codes | EDUCATION 4 grouped as "Other"; EDUCATION 0, 5, 6 as "Unknown"; MARRIAGE 0 and 3 as "Other" | Matches the categories in the workbook tables |
 | Power Query | Used for most cleaning and formatting | Repeatable, auditable steps |
 
-The late-month count is built from the six PAY columns and uses only months before the default outcome.

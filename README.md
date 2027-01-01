@@ -10,7 +10,7 @@ Projects are organized into individual folders, each with its own documentation 
 
 | Project | Description | Focus Areas | Links |
 |---|---|---|---|
-| **[Credit Card Default Risk and Customer Segments](project-4-credit-card-default-risk/README.md)** | Finds which customers are most likely to fall behind on payments, and how credit limits and review triggers should be set. Headline: customers with two or more late months default at 52.8%, versus 15.0% for everyone else. | Power Query, Data Cleaning, PivotTables, Excel Dashboard, Business Recommendations | [Project README](project-4-credit-card-default-risk/README.md) · [Summary](project-4-credit-card-default-risk/Summary.md) · [Cleaning Log](project-4-credit-card-default-risk/Cleaning_Log.md) |
+| **[Credit Card Default Risk and Customer Segments](project-4-credit-card-default-risk/README.md)** | Looks at default by education, marriage, sex, and age, and how credit limit relates to education. Headline: 22.1% of accounts defaulted; default was 19.2% for graduate school versus 25.2% for high school. | Power Query, Data Cleaning, PivotTables, Excel Dashboard, Business Recommendations | [Project README](project-4-credit-card-default-risk/README.md) · [Summary](project-4-credit-card-default-risk/Summary.md) · [Cleaning Log](project-4-credit-card-default-risk/Cleaning_Log.md) |
 | *More projects coming soon.* | | | |
 
 ---
@@ -56,4 +56,4 @@ Each project aims to:
 
 ## A Note on AI Assistance
 
-I did the data cleaning, formatting, and dashboard in Excel, and looked up formulas and methods on Google. AI (Claude) helped frame the business question, draft the recommendation wording, and run a separate calculation of the default rates on the raw data, which is the check behind the headline figures. The conclusions and recommendations are mine.
+I did the data cleaning, formatting, summary tables, PivotTables, and dashboard in Excel, and looked up formulas and methods on Google. AI (Claude) helped frame the business question and check and edit the write-up. The conclusions and recommendations are mine.

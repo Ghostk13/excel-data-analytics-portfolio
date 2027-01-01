@@ -1,12 +1,10 @@
-# Credit Card Default Risk and Customer Segments (Excel)
+# Credit Card Default Risk by Education and Customer Profile (Excel)
 
-An analytics project on 30,000 credit card accounts to identify which customer segments are most likely to fall behind on payments, and how a bank should set credit limits and review thresholds for each.
+An Excel analysis of 30,000 credit card accounts. It looks at how default varies by education, credit limit, age, sex, and marriage status, and what a bank could do with those patterns.
 
-The project includes Power Query cleaning, decoded codes, renamed columns, currency formatting, PivotTables, formula-based default rates, and an Excel dashboard.
+The workbook has a cleaned data tab, summary tables for default and credit limit, PivotTables, and a dashboard.
 
 **Overall default rate: 22.1% (6,636 of 30,000 accounts)**
-
-*Note: The figures below come from a separate calculation on the raw data. They have not yet been reproduced in the Excel workbook.*
 
 ### Where to Start
 
@@ -19,32 +17,38 @@ The project includes Power Query cleaning, decoded codes, renamed columns, curre
 
 ## Dashboard
 
-![Excel dashboard: default rate by credit limit and education](screenshots/dashboard.png)
+![Excel dashboard: default by education, marriage, sex, age, and leftover balances](screenshots/dashboard.png)
 
-The dashboard shows the split of defaults (23,364 no, 6,636 yes), default by education, marriage, sex and age, and leftover balances over six months, with slicers for payment status and month.
+The dashboard shows the split of defaults (23,364 no, 6,636 yes), default by education, marriage, sex, and age, and leftover balances over six months, with slicers for payment status and month.
 
 ---
 
 ## Business Question
 
-**Which customer segments are most likely to fall behind on payments, and how should a bank set credit limits and review thresholds for each one?**
+**Which customer segments are most likely to default, and how does credit limit relate to education and other profile traits?**
 
 ## Key Findings
 
 | Factor | Finding |
 |---|---|
-| Late months (of six) | 0: 11.7% · 1: 29.8% · 2: 38.8% · 6: 70.3% |
-| Two or more late months | 52.8% default, versus 15.0% for everyone else |
-| Share of defaults | Accounts with two or more late months are 19% of accounts but 45% of defaults |
-| Credit limit (NT$) | 50,000 or less: 31.8% · 50,000 to 100,000: 25.8% · 100,000 to 200,000: 19.5% · over 200,000: 14.7% |
-| Education | High school: 25.2% · University: 23.7% · Graduate school: 19.2% |
-| Age | Under 25: 27.2% · 25 to 34: 20.3% · 35 to 44: 21.9% · 45 to 59: 24.2% |
+| Overall | 22.1% of accounts defaulted |
+| Education | Default: graduate school 19.2% · university 23.7% · high school 25.2% |
+| Education and credit limit | Average limit: graduate school about NT$213,000 · university about NT$147,000 · high school about NT$127,000 |
+| Share of limit held by defaulters | Graduate school 16.1% · university 18.2% · high school 19.5% |
+| Age | 21-30: 22.4% · 31-40: 20.4% · 41-50: 23.3% · 51-60: 25.2% · 61-70: 26.5% |
+| Sex | Female 20.8% · male 24.2% |
+| Marriage | Single 20.9% · married 23.5% |
+| Balances | 75% to 81% of accounts in each education group had a balance during the six months |
 
-### Most Significant Finding: The Second Late Month
+### Most Significant Finding: Education Lines Up With Both Limit and Default
 
-Default rises with each late month, but the largest gap in the split is at two or more late months. Accounts with two or more late months default at 52.8%, about 3.5 times the rate of the rest of the portfolio. Those accounts are 19% of the book and produce 45% of defaults.
+Graduate-school customers have the highest average credit limit and the lowest default rate. High-school customers have the lowest average limit and the highest default rate. The pattern holds across the three largest groups.
 
-This is an association in historical data, not proof that a review trigger would prevent defaults. The data does not show what happened after any intervention.
+This is an association in historical data. The table does not show why it happens.
+
+### A Hypothesis That the Data Does Not Support
+
+One idea was that customers with more education are more comfortable carrying balances. The balance table does not show that. Between 75% and 81% of accounts in every education group had a balance, with no clear trend.
 
 ---
 
@@ -52,7 +56,7 @@ This is an association in historical data, not proof that a review trigger would
 
 - **Records:** 30,000 credit card accounts
 - **Period:** 2005 (Taiwan), amounts in New Taiwan dollars (NT$)
-- **Data:** Credit limit, demographics, six months of payment status, bill and payment amounts, and default next month
+- **Data:** Credit limit, education, sex, marriage, age, six months of payment status, bill and payment amounts, and default next month
 
 **Source:** [UCI Machine Learning Repository: Default of Credit Card Clients](https://archive.ics.uci.edu/dataset/350/default+of+credit+card+clients)
 
@@ -66,36 +70,28 @@ See the [Cleaning Log](Cleaning_Log.md) for the documented preparation steps.
 - Decoded coded fields (for example, EDUCATION 1 to Graduate School, SEX 2 to Female) using the UCI data dictionary.
 - Renamed columns to descriptive names that match what each column represents.
 - Formatted credit limit, bill, and payment amounts, and related charts, as currency (NT$).
-- Built a lookup tab for the PAY_0, PAY_2 to PAY_6 status codes. The file has no PAY_1 column.
-- Grouped undocumented EDUCATION codes (0, 4, 5, 6) and MARRIAGE code 0 as "Other/Unknown."
+- Grouped undocumented codes: EDUCATION 4 as "Other," and EDUCATION 0, 5, and 6 as "Unknown." MARRIAGE 0 and 3 are grouped as "Other."
 - Used Power Query for most of the cleaning and formatting.
 
-### 2. Analysis
-- Built the late-month count from the six payment status columns, using only months before the default outcome.
-- Default rates and segment breakdowns were calculated from the raw data in a separate check. Reproducing them in the Excel workbook with PivotTables and IF / COUNTIFS formulas is pending.
+### 2. Summary Tables and PivotTables
+- Built summary tables for default rate by education, marriage, sex, and age, and for credit limit by education.
+- Used PivotTables to count defaults by education, marriage, sex, and age.
+- Average credit limit is the group's total credit limit divided by the number of accounts in that group.
 
 ### 3. Dashboard
-- Built a simple Excel dashboard on the pivot tables, with KPI cells and charts.
-
----
-
-## How AI Was Used
-
-I did the data cleaning, formatting, and dashboard in Excel, and looked up formulas and methods on Google. AI (Claude) helped frame the business question, draft the recommendation wording, and run a separate calculation of the default rates on the raw data. The conclusions and recommendations are mine.
+- Built a simple Excel dashboard on the pivot tables, with charts and slicers.
 
 ---
 
 ## Recommendations
 
-Customers with two or more late months default at 52.8%, compared with 15.0% for everyone else.
-
-1. Add a review trigger after the second late month.
-2. Consider lower credit limits for accounts at NT$50,000 or less, where default is highest.
-3. Test the rule on newer data before relying on it.
+1. **Review limits and monitoring for high-school and older-age segments.** High-school customers default at 25.2%, and customers aged 51 to 70 default at 25.2% to 26.5%.
+2. **Check whether education-based limits are justified.** Limits are much higher for graduate-school customers, whose default rate is lowest. Test whether the pattern holds in newer data before relying on it.
+3. **Do not treat balances as a driver of default** based on this data.
 
 ---
 
 ## Limitations
 
-- The data is from 2005 and describes one portfolio in one country. Results are a method exercise, not current lending advice.
-- Default is measured as next month's outcome, so the analysis does not show the effect of any intervention.
+- The data is from 2005 and describes one portfolio in one country. Results are an analysis exercise, not current lending advice.
+- Associations show patterns, not causes.
