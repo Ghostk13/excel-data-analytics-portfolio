@@ -56,4 +56,10 @@ Each project aims to:
 
 ## A Note on AI Assistance
 
-AI tools were used as supporting resources in this portfolio, including structuring documentation and checking calculations. Analytical decisions, interpretation of findings, and final recommendations are mine. Calculations are checked against the underlying data before being reported.
+AI tools (Claude) were used as support in this portfolio, in three ways:
+
+- **Business questions:** Helped sharpen the question, choose the segments to compare, and draft the recommendation wording. The question and the conclusions are mine.
+- **Calculations:** Computed the default rates and segment breakdowns from the raw data in code, as a second calculation to compare against the Excel work.
+- **Checking:** Compared those results against my own PivotTables, the summary tables, and dashboard totals in the workbook. Where they matched, I used the figures; where they did not, I rechecked the data before reporting.
+
+Analytical decisions, interpretation of findings, and final recommendations are mine.

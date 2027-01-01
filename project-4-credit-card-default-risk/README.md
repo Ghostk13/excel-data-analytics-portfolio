@@ -78,6 +78,16 @@ See the [Cleaning Log](Cleaning_Log.md) for the documented preparation steps.
 
 ---
 
+## How AI Was Used
+
+- **Business questions:** Claude helped frame the question, choose segments to compare, and draft the recommendation wording.
+- **Calculations:** Claude computed default rates and segment breakdowns from the raw data in code, as a second calculation.
+- **Checking:** Results were compared with the workbook's own PivotTables and summary tables. Matches include the overall split (23,364 no default, 6,636 default), education (19.2% graduate school, 23.7% university), and marriage (20.9% single, 23.5% married).
+
+The question, the conclusions, and the recommendations are mine.
+
+---
+
 ## Recommendations
 
 Customers with two or more late months default at 52.8%, compared with 15.0% for everyone else.
