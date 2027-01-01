@@ -19,7 +19,7 @@ The workbook has a cleaned data tab, summary tables for default and credit limit
 
 ![Excel dashboard: default by education, marriage, sex, age, and leftover balances](screenshots/dashboard.png)
 
-The dashboard shows the split of defaults (23,364 no, 6,636 yes), default by education, marriage, sex, and age, and leftover balances over six months, with slicers for payment status and month.
+The dashboard shows the split of defaults (23,364 no, 6,636 yes), default by education, marriage, sex, and age, and leftover balances over six months, with slicers for default payment next month and month.
 
 ---
 
