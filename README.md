@@ -56,4 +56,4 @@ Each project aims to:
 
 ## A Note on AI Assistance
 
-I did the data cleaning, formatting, summary tables, PivotTables, and dashboard in Excel, and looked up formulas and methods on Google. AI (Claude) helped frame the business question and check and edit the write-up. The conclusions and recommendations are mine.
+I did the data cleaning, formatting, summary tables, PivotTables, and dashboard in Excel, and looked up formulas and methods on Google. AI (Claude) helped frame the business question, check and edit the write-up, and catch errors in the workbook. Those included an inverted credit-usage formula, a stray #VALUE! cell, misspelled labels, a mislabeled pivot sheet, an all-zero September leftover column, and undocumented negative bill amounts. The fixes were made in a corrected copy and are being checked in Excel. The conclusions and recommendations are mine.
