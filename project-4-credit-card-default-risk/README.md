@@ -6,6 +6,8 @@ The project includes Power Query cleaning, decoded codes, renamed columns, curre
 
 **Overall default rate: 22.1% (6,636 of 30,000 accounts)**
 
+*Note: The figures below come from a separate calculation on the raw data. They have not yet been reproduced in the Excel workbook.*
+
 ### Where to Start
 
 | If you want... | Open |
@@ -69,9 +71,8 @@ See the [Cleaning Log](Cleaning_Log.md) for the documented preparation steps.
 - Used Power Query for most of the cleaning and formatting.
 
 ### 2. Analysis
-- Built a late-month count from the six payment status columns.
-- Calculated default rates with PivotTables, then validated them by cross-checking with IF and COUNTIFS formulas. This is a form of data validation.
-- Checked that the late-month count uses only months before the default outcome, so there is no leakage.
+- Built the late-month count from the six payment status columns, using only months before the default outcome.
+- Default rates and segment breakdowns were calculated from the raw data in a separate check. Reproducing them in the Excel workbook with PivotTables and IF / COUNTIFS formulas is pending.
 
 ### 3. Dashboard
 - Built a simple Excel dashboard on the pivot tables, with KPI cells and charts.
@@ -80,7 +81,7 @@ See the [Cleaning Log](Cleaning_Log.md) for the documented preparation steps.
 
 ## How AI Was Used
 
-All calculations were done by me in Excel. I looked up every formula, function, and method on Google. AI helped find and fix errors in my work, such as formula mistakes and mislabeled categories. The question, the conclusions, and the recommendations are mine.
+I did the data cleaning, formatting, and dashboard in Excel, and looked up formulas and methods on Google. AI (Claude) helped frame the business question, draft the recommendation wording, and run a separate calculation of the default rates on the raw data. The conclusions and recommendations are mine.
 
 ---
 

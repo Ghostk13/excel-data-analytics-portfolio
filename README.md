@@ -56,4 +56,4 @@ Each project aims to:
 
 ## A Note on AI Assistance
 
-All calculations were done by me in Excel. I looked up every formula, function, and method on Google. AI helped find and fix errors in my work, such as formula mistakes and mislabeled categories. The analysis, the conclusions, and the recommendations are mine.
+I did the data cleaning, formatting, and dashboard in Excel, and looked up formulas and methods on Google. AI (Claude) helped frame the business question, draft the recommendation wording, and run a separate calculation of the default rates on the raw data, which is the check behind the headline figures. The conclusions and recommendations are mine.
