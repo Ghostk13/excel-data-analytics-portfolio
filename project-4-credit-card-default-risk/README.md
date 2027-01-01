@@ -40,9 +40,9 @@ The dashboard shows the split of defaults (23,364 no, 6,636 yes), default by edu
 | Marriage | Single 20.9% · married 23.5% |
 | Balances | 75% to 81% of accounts in each education group had a balance during the six months |
 
-### Most Significant Finding: Education Lines Up With Both Limit and Default
+### Most Significant Finding: Education May Suggest a Link to Limit and Default
 
-Graduate-school customers have the highest average credit limit and the lowest default rate. High-school customers have the lowest average limit and the highest default rate. The pattern holds across the three largest groups.
+The data may suggest that higher education goes with a higher average credit limit and a lower default rate. Graduate-school customers have the highest average limit and the lowest default rate, and high-school customers have the lowest limit and the highest default rate.
 
 This is an association in historical data. The table does not show why it happens.
 
