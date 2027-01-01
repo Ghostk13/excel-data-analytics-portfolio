@@ -1,5 +1,7 @@
 # Recommendations: Credit Card Default
 
-1. **Review limits and monitoring for high-school and older-age segments.** These have the highest default rates.
-2. **Check whether education-based limits are justified.** Test the pattern on newer data before relying on it.
-3. **Do not treat balances as a driver of default** based on this data.
+The main next step is more information, not a policy change yet.
+
+1. **Collect more data on the groups.** Add income and employment, so the education pattern can be tested against income.
+2. **Gather more data on under-represented groups.** Older customers (61 and over: 272 accounts) and "Other" or "Unknown" education (468 accounts) are too small to draw firm conclusions.
+3. **Test the education pattern on newer data** before using it to set limits.

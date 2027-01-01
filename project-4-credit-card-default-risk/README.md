@@ -85,9 +85,11 @@ See the [Cleaning Log](Cleaning_Log.md) for the documented preparation steps.
 
 ## Recommendations
 
-1. **Review limits and monitoring for high-school and older-age segments.** High-school customers default at 25.2%, and customers aged 51 to 70 default at 25.2% to 26.5%.
-2. **Check whether education-based limits are justified.** Limits are much higher for graduate-school customers, whose default rate is lowest. Test whether the pattern holds in newer data before relying on it.
-3. **Do not treat balances as a driver of default** based on this data.
+The main next step is more information, not a policy change yet.
+
+1. **Collect more data on the groups.** Add income and employment, so the education pattern can be tested against what customers earn, not only how they are educated.
+2. **Gather more data on under-represented groups.** Older customers (61 and over: 272 accounts) and customers with "Other" or "Unknown" education (468 accounts) are small groups, so their patterns are less reliable.
+3. **Test the education pattern on newer data** before using it to set limits.
 
 ---
 
@@ -95,3 +97,5 @@ See the [Cleaning Log](Cleaning_Log.md) for the documented preparation steps.
 
 - The data is from 2005 and describes one portfolio in one country. Results are an analysis exercise, not current lending advice.
 - Associations show patterns, not causes.
+- The data has no income or employment fields, so education cannot be separated from income.
+- Some groups are small or not representative: customers 61 and over (272 accounts), and "Other" or "Unknown" education (468 accounts), are too few to draw firm conclusions.
