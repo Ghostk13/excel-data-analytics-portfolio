@@ -70,7 +70,7 @@ See the [Cleaning Log](Cleaning_Log.md) for the documented preparation steps.
 
 ### 2. Analysis
 - Built a late-month count from the six payment status columns.
-- Calculated default rates with PivotTables, and cross-checked them with IF and COUNTIFS formulas.
+- Calculated default rates with PivotTables, then validated them by cross-checking with IF and COUNTIFS formulas. This is a form of data validation.
 - Checked that the late-month count uses only months before the default outcome, so there is no leakage.
 
 ### 3. Dashboard
